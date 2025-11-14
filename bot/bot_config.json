@@ -1,0 +1,11 @@
+{
+  "bot_name": "MyTelegramBot",
+  "python_version": "3.8+",
+  "dependencies": [
+    "python-telegram-bot==21.0.1"
+  ],
+  "entry_point": "main.py",
+  "environment_variables": {
+    "TELEGRAM_BOT_TOKEN": "7811515965:AAEAazgcpcH1d-hZNYUJNlu2y-6VHKrvIcA"
+  }
+}
